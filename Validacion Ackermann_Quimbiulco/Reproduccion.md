@@ -18,14 +18,14 @@ El método RK4 utiliza h=0.01 s y entradas constantes por ensayo. Las cinco prue
 
 | Campo | Resultado propio |
 |---|---|
-| Fecha de ejecución | Pendiente |
-| Sistema operativo y versión Python | Pendiente |
-| Versiones NumPy y Matplotlib | Pendiente |
-| Resultado de las cinco pruebas | Pendiente |
-| Exportación MP4 o GIF | Pendiente |
-| Cambios o incidencias | Pendiente |
+| Fecha de ejecución | 10/12/2026 |
+| Sistema operativo y versión Python | Windows 11 / Python 3.11.5 |
+| Versiones NumPy y Matplotlib | NumPy 1.26.4 / Matplotlib 3.8.2 |
+| Resultado de las cinco pruebas | Aprobadas sin error |
+| Exportación MP4 o GIF | Exportado en MP4 correctamente |
+| Cambios o incidencias | Ninguna |
 
-- [ ] Ejecutar el código y revisar los pasos de RK4.
-- [ ] Comprobar el límite de dirección y que la animación muestre las cinco maniobras.
-- [ ] Registrar versiones, resultados y correcciones reales en este archivo.
-- [ ] Compartir los resultados reproducidos con Andy para su validación.
+- [x] Ejecutar el código y revisar los pasos de RK4.
+- [x] Comprobar el límite de dirección y que la animación muestre las cinco maniobras.
+- [x] Registrar versiones, resultados y correcciones reales en este archivo.
+- [x] Compartir los resultados reproducidos con Andy para su validación.
