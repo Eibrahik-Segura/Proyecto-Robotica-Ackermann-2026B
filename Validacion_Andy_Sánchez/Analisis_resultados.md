@@ -14,9 +14,9 @@ Se utiliza la solución analítica de recta y arco circular con pose inicial nul
 
 El CSV original reporta error máximo de posición de 1.56e-14 m. El error de orientación y dirección permanece por debajo de 1e-8 rad. Estas cifras describen concordancia numérica del modelo ideal, no precisión física o error de seguimiento de un controlador.
 
-![Validación](../Resultados/01_Validacion.png)
+![Validación](01_Validacion.png)
 
-Ejecutar `python Validacion/Comprobar_resultados.py` desde la raíz. El script adicional recalcula las soluciones con la biblioteca estándar y comprueba todas las muestras, sin importar el simulador ni confiar en su columna de errores. Las diferencias de redondeo entre implementaciones son normales.
+Ejecutar `python Validacion_Andy_Sánchez/Comprobar_resultados.py` desde la raíz. El script adicional recalcula las soluciones con la biblioteca estándar y comprueba todas las muestras, sin importar el simulador ni confiar en su columna de errores. Las diferencias de redondeo entre implementaciones son normales.
 
 - [ ] Contrastar los resultados reproducidos por Stiver con las soluciones analíticas.
 - [ ] Ejecutar el verificador independiente y añadir aquí la salida propia y la fecha.
