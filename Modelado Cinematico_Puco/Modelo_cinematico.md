@@ -16,7 +16,7 @@ Se adopta un vehículo rígido de cuatro ruedas, en suelo horizontal, a baja vel
 | Velocidad de dirección máxima | ±0.60 rad/s | Límite de diseño |
 | Velocidad nominal / máxima | 0.30 / 0.50 m/s | Operación lenta |
 
-![Marcos del vehículo](../Resultados/00_Marcos.png)
+![Marcos del vehículo](00_Marcos.png)
 
 ## Marcos de referencia
 
