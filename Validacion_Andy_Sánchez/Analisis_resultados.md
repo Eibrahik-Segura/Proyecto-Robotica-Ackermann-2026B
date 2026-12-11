@@ -23,4 +23,4 @@ Ejecutar `python Validacion_Andy_Sánchez/Comprobar_resultados.py` desde la raí
 - [ ] Revisar consistencia entre la tabla 2 del informe, el CSV y las figuras.
 - [ ] Actualizar README con cualquier incidencia y registrar los cambios reales.
 
-Registro propio: pendiente de revisión y ejecución por el integrante.
+
